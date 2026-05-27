@@ -1,0 +1,9 @@
+{
+  "name": "notion-fb-ads-dashboard",
+  "version": "1.0.0",
+  "description": "Self-contained HTML dashboard that fetches lead-gen Facebook Ads data from a Google Sheet (via opensheet.elk.sh) and renders inline inside Notion.",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  }
+}
